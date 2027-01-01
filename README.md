@@ -5,11 +5,11 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF7A18&center=true&vCenter=true&width=680&lines=I+build+products%2C+not+just+projects;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+CRAG%2C+CitruSaaS+%26+BillSaathi;Learning+GenAI+%26+agentic+systems" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=680&lines=I+build+products%2C+not+just+projects;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+CRAG%2C+CitruSaaS+%26+BillSaathi;Learning+GenAI+%26+agentic+systems" alt="Typing animation"/>
 </p>
 
 <p align="center">
-  <a href="https://mohitshekhawat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF7A18?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://mohitshekhawat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/mohit-shekhawat-a95650311"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/KO2hzkS1WO/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="mailto:mohitshekhawat1029@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -80,20 +80,20 @@ I build products, not just projects. B.Tech CSE student at **IIIT Vadodara (2024
 ## 📊 Stats and activity
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=mohitshekhawat123&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" alt="GitHub stats"/>
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohitshekhawat123&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC" alt="Top languages"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=mohitshekhawat123&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" alt="GitHub stats"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohitshekhawat123&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" alt="Top languages"/>
 </p>
 
 ### 🔥 Streak stats
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=mohitshekhawat123&hide_border=true&background=0D1117&border=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="Contribution streak"/>
+  <img height="170" src="https://streak-stats.demolab.com/?user=mohitshekhawat123&hide_border=true&background=000000&border=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="Contribution streak"/>
 </p>
 
 ### ⚡ Contribution activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=0D1117&color=ffffff&line=FF7A18&point=FFC531" alt="Contribution activity graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=000000&color=ffffff&line=ffffff&point=cccccc" alt="Contribution activity graph"/>
 </p>
 
 <div align="center">
