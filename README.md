@@ -59,7 +59,11 @@ Full-stack developer and B.Tech CSE student at **IIIT Vadodara (2024–2028)**, 
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=0D1117&color=ffffff&line=888888&point=ffffff" alt="Contribution activity graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/snake.svg" />
+  </picture>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:333333,100:000000&height=80&section=footer" alt=""/>
