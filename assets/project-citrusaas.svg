@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 230" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-<rect width="590" height="230" rx="20" fill="#0d1117" stroke="#30363d"/>
-<rect x="34" y="34" width="54" height="5" rx="2.5" fill="#ffffff"/>
-<text x="34" y="102" font-size="42" font-weight="700" fill="#ffffff">CitruSaaS</text>
-<text x="34" y="142" font-size="22" fill="#d6d6d6">Browser IDE + terminal</text>
-<text x="34" y="182" font-size="19" fill="#9a9a9a">Stack/module generator</text>
-<text x="34" y="208" font-size="19" fill="#9a9a9a">Joint project with Ojas Dhargave</text>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d14"/><stop offset="1" stop-color="#ffc531" stop-opacity=".16"/></linearGradient></defs>
+<rect width="590" height="230" rx="20" fill="url(#g)" stroke="#ffc531" stroke-opacity=".55"/>
+<rect x="0" y="0" width="8" height="230" rx="4" fill="#ffc531"/>
+<circle cx="520" cy="52" r="30" fill="#ffc531" fill-opacity=".16"/>
+<text x="520" y="63" font-size="30" text-anchor="middle">🍊</text>
+<text x="34" y="92" font-size="44" font-weight="800" fill="#ffffff">CitruSaaS</text>
+<text x="34" y="134" font-size="23" font-weight="600" fill="#ffc531">Browser IDE + terminal</text>
+<text x="34" y="182" font-size="19" fill="#a7a7b8">Stack/module generator</text><text x="34" y="210" font-size="19" fill="#a7a7b8">Joint project with Ojas</text>
 </svg>
