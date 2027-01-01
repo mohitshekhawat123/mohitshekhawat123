@@ -1,7 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:333333&height=170&section=header&text=Mohit%20Shekhawat&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" alt="Mohit Shekhawat — Full-Stack Developer"/>
+<div align="center">
+
+<img src="./assets/hero.svg" alt="Mohit Shekhawat: full-stack developer" width="100%"/>
+
+</div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=888888&center=true&vCenter=true&width=680&lines=React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+CRAG%2C+CitruSaaS+%26+BillSaathi;Now+exploring+GenAI+%26+agentic+systems" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=888888&center=true&vCenter=true&width=680&lines=Full-stack+web+developer;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+CRAG%2C+CitruSaaS+%26+BillSaathi;Always+learning+new+things" alt="Typing animation"/>
 </p>
 
 <p align="center">
@@ -11,7 +15,14 @@
   <a href="mailto:mohitshekhawat1029@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-## About
+<p align="center">
+  <a href="https://github.com/mohitshekhawat123?tab=repositories&sort=stargazers"><img alt="Total stars" src="https://custom-icon-badges.demolab.com/github/stars/mohitshekhawat123?color=000000&style=for-the-badge&labelColor=333333&logo=star"/></a>
+  <a href="https://github.com/mohitshekhawat123?tab=followers"><img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/mohitshekhawat123?color=000000&labelColor=333333&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
+</p>
+
+<img src="./assets/tiles.svg" alt="Build, ship, learn" width="100%"/>
+
+## 👨‍💻 About me
 
 Full-stack developer and B.Tech CSE student at **IIIT Vadodara (2024–2028)**, based in Jaipur / Gandhinagar. I build complete products — frontend, backend, database, payments and deployment — and ship them live.
 
@@ -19,51 +30,77 @@ Full-stack developer and B.Tech CSE student at **IIIT Vadodara (2024–2028)**, 
 - 🌱 **Currently learning:** GenAI, LangChain, LangGraph, RAG and agentic AI — building projects as I go
 - 🏆 **HackIIITV Runner-Up** (Cliffy) · **400+ LeetCode** problems solved
 - 💬 **Ask me about:** React/Next.js apps, Node.js APIs, PostgreSQL/Prisma, Redis, Docker and deploying on Render/Vercel
+- 📫 **Reach me:** [mohitshekhawat1029@gmail.com](mailto:mohitshekhawat1029@gmail.com) · [portfolio](https://mohitshekhawat.vercel.app/)
 
-## Featured projects
+## 📘 Top projects
 
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **CRAG** | Full-stack e-commerce — customer + admin, Razorpay payments (test mode), refunds, coupons, verified reviews, Redis, Docker/Nginx, CI | React · Node · Express · PostgreSQL/Prisma | [Live](https://crag-navy.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CRAG) |
-| **CitruSaaS** | Browser-based IDE with integrated terminal and stack/module generator — joint project with [Ojas Dhargave](https://github.com/ojasdhargave-iiitv) | React · TypeScript · Express · PostgreSQL · WebSockets | [Live](https://citrusaas.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CitruSaaS) |
-| **Signalist** | Stock tracking with watchlists, price/volume alerts and market-news summaries | Next.js · TypeScript · MongoDB · Inngest | [Live](https://stock-app-one-eta.vercel.app/sign-in) · [Code](https://github.com/mohitshekhawat123/Stock_app) |
-| **BillSaathi** | Simple-English bills & notes reminder app built for my father (mock BBPS backend, not live payments) | Expo · React Native · TypeScript · Node | [Code](https://github.com/mohitshekhawat123/BillSathi) |
-| **Portfolio** | Black-and-white animated portfolio with case studies, timelapse and a ⌘K terminal | HTML · CSS · JavaScript · Vercel | [Live](https://mohitshekhawat.vercel.app/) · [Code](https://github.com/mohitshekhawat123/main-portfolio) |
+<div align="center">
 
-## Stack
+<a href="https://github.com/mohitshekhawat123/CRAG"><img src="./assets/project-crag.svg" alt="CRAG" width="49%"/></a>
+<a href="https://github.com/mohitshekhawat123/CitruSaaS"><img src="./assets/project-citrusaas.svg" alt="CitruSaaS" width="49%"/></a>
+<a href="https://github.com/mohitshekhawat123/Stock_app"><img src="./assets/project-signalist.svg" alt="Signalist" width="49%"/></a>
+<a href="https://github.com/mohitshekhawat123/BillSathi"><img src="./assets/project-billsaathi.svg" alt="BillSaathi" width="49%"/></a>
+
+</div>
+
+| Project | What it is | Links |
+|---|---|---|
+| **CRAG** | Full-stack e-commerce — customer + admin, Razorpay payments (test mode), refunds, coupons, verified reviews, Redis, Docker/Nginx, CI | [Live](https://crag-navy.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CRAG) |
+| **CitruSaaS** | Browser-based IDE with integrated terminal and stack/module generator — joint project with [Ojas Dhargave](https://github.com/ojasdhargave-iiitv) | [Live](https://citrusaas.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CitruSaaS) |
+| **Signalist** | Stock tracking with watchlists, price/volume alerts and market-news summaries | [Live](https://stock-app-one-eta.vercel.app/sign-in) · [Code](https://github.com/mohitshekhawat123/Stock_app) |
+| **BillSaathi** | Simple-English bills & notes reminder app built for my father (mock BBPS backend, not live payments) | [Code](https://github.com/mohitshekhawat123/BillSathi) |
+| **Portfolio** | Black-and-white animated portfolio with case studies, timelapse and a ⌘K terminal | [Live](https://mohitshekhawat.vercel.app/) · [Code](https://github.com/mohitshekhawat123/main-portfolio) |
+
+## 🛠️ My favorite tools
+
+### Programming languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,postgres&theme=dark&perline=8" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, Express, PostgreSQL"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,cpp,c,python,postgres&theme=dark" alt="TypeScript, JavaScript, C++, C, Python, SQL"/>
 </p>
+
+### Frameworks and libraries
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,redis,docker,nginx,git,github,vercel,python&theme=dark&perline=8" alt="MongoDB, Redis, Docker, Nginx, Git, GitHub, Vercel, Python"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,prisma&theme=dark" alt="React, Next.js, Node.js, Express, Tailwind, Prisma"/>
+</p>
+
+### Databases, cloud and tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,redis,docker,nginx,git,github,vercel&theme=dark" alt="MongoDB, Redis, Docker, Nginx, Git, GitHub, Vercel"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Prisma-000000?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/Razorpay-000000?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/SQL-000000?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=white" alt="LangChain (learning)"/>
   <img src="https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph (learning)"/>
 </p>
 
-## GitHub activity
+## 📊 Stats and activity
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=mohitshekhawat123&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" alt="GitHub stats"/>
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohitshekhawat123&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC" alt="Top languages"/>
 </p>
+
+### 🔥 Streak stats
+
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=mohitshekhawat123&hide_border=true&background=0D1117&border=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="Contribution streak"/>
 </p>
 
+### ⚡ Contribution activity
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/snake.svg" />
-  </picture>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=0D1117&color=ffffff&line=888888&point=ffffff" alt="Contribution activity graph"/>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:333333,100:000000&height=80&section=footer" alt=""/>
+<div align="center">
+
+<a href="https://mohitshekhawat.vercel.app/">portfolio</a> &nbsp;/&nbsp;
+<a href="https://www.linkedin.com/in/mohit-shekhawat-a95650311">linkedin</a> &nbsp;/&nbsp;
+<a href="https://leetcode.com/u/KO2hzkS1WO/">leetcode</a> &nbsp;/&nbsp;
+<a href="mailto:mohitshekhawat1029@gmail.com">email</a>
+
+</div>
