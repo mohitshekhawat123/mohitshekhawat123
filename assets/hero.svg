@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#2b2b2b"/></linearGradient></defs>
+<rect width="1200" height="340" rx="24" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="180" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+<circle cx="1050" cy="60" r="120" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+<circle cx="1050" cy="60" r="60" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+<text x="70" y="105" font-size="26" letter-spacing="6" fill="#9a9a9a">HELLO, I'M</text>
+<text x="66" y="185" font-size="76" font-weight="700" fill="#ffffff">Mohit Shekhawat</text>
+<text x="70" y="240" font-size="30" fill="#d6d6d6">Full-Stack Developer · CSE @ IIIT Vadodara '28</text>
+<rect x="70" y="272" width="300" height="4" rx="2" fill="#ffffff"/>
+<text x="70" y="312" font-size="20" fill="#9a9a9a">Jaipur / Gandhinagar · React · Next.js · TypeScript · Node.js</text>
+</svg>
