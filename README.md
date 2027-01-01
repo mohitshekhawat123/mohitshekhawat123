@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Mohit Shekhawat: full-stack developer" width="100%"/>
+<img src="./assets/hero.svg" alt="Mohit Shekhawat — I build products, not just projects" width="100%"/>
 
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=888888&center=true&vCenter=true&width=680&lines=Full-stack+web+developer;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+CRAG%2C+CitruSaaS+%26+BillSaathi;Always+learning+new+things" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF7A18&center=true&vCenter=true&width=680&lines=I+build+products%2C+not+just+projects;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+CRAG%2C+CitruSaaS+%26+BillSaathi;Learning+GenAI+%26+agentic+systems" alt="Typing animation"/>
 </p>
 
 <p align="center">
-  <a href="https://mohitshekhawat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://mohitshekhawat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF7A18?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/mohit-shekhawat-a95650311"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/KO2hzkS1WO/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="mailto:mohitshekhawat1029@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About me
 
-Full-stack developer and B.Tech CSE student at **IIIT Vadodara (2024–2028)**, based in Jaipur / Gandhinagar. I build complete products — frontend, backend, database, payments and deployment — and ship them live.
+I build products, not just projects. B.Tech CSE student at **IIIT Vadodara (2024–2028)**, based in Jaipur / Gandhinagar — I take ideas from frontend to backend, database, payments and deployment, and ship them live for real users.
 
 - 🔭 **Currently building:** [CRAG](https://github.com/mohitshekhawat123/CRAG) (e-commerce), [CitruSaaS](https://github.com/mohitshekhawat123/CitruSaaS) (browser IDE, joint project) and [BillSaathi](https://github.com/mohitshekhawat123/BillSathi) (bills & notes app)
 - 🌱 **Currently learning:** GenAI, LangChain, LangGraph, RAG and agentic AI — building projects as I go
@@ -93,7 +93,7 @@ Full-stack developer and B.Tech CSE student at **IIIT Vadodara (2024–2028)**, 
 ### ⚡ Contribution activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=0D1117&color=ffffff&line=888888&point=ffffff" alt="Contribution activity graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=0D1117&color=ffffff&line=FF7A18&point=FFC531" alt="Contribution activity graph"/>
 </p>
 
 <div align="center">
