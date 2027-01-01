@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="190" rx="20" fill="#0d1117" stroke="#30363d"/>
+<rect x="405" y="0" width="390" height="190" rx="20" fill="#0d1117" stroke="#30363d"/>
+<rect x="810" y="0" width="390" height="190" rx="20" fill="#0d1117" stroke="#30363d"/>
+<text x="36" y="66" font-size="34" font-weight="700" fill="#ffffff">Build</text>
+<text x="36" y="108" font-size="20" fill="#b8b8b8">Complete products, shipped live —</text>
+<text x="36" y="138" font-size="20" fill="#b8b8b8">frontend to deployment.</text>
+<text x="441" y="66" font-size="34" font-weight="700" fill="#ffffff">Ship</text>
+<text x="441" y="108" font-size="20" fill="#b8b8b8">Payments, Redis, Docker, CI —</text>
+<text x="441" y="138" font-size="20" fill="#b8b8b8">production concerns included.</text>
+<text x="846" y="66" font-size="34" font-weight="700" fill="#ffffff">Learn</text>
+<text x="846" y="108" font-size="20" fill="#b8b8b8">GenAI, LangChain, LangGraph</text>
+<text x="846" y="138" font-size="20" fill="#b8b8b8">and agentic systems, by building.</text>
+</svg>
