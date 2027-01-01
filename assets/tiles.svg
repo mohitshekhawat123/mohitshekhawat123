@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-<rect x="0" y="0" width="390" height="190" rx="20" fill="#0d1117" stroke="#30363d"/>
-<rect x="405" y="0" width="390" height="190" rx="20" fill="#0d1117" stroke="#30363d"/>
-<rect x="810" y="0" width="390" height="190" rx="20" fill="#0d1117" stroke="#30363d"/>
-<text x="36" y="66" font-size="34" font-weight="700" fill="#ffffff">Build</text>
-<text x="36" y="108" font-size="20" fill="#b8b8b8">Complete products, shipped live —</text>
-<text x="36" y="138" font-size="20" fill="#b8b8b8">frontend to deployment.</text>
-<text x="441" y="66" font-size="34" font-weight="700" fill="#ffffff">Ship</text>
-<text x="441" y="108" font-size="20" fill="#b8b8b8">Payments, Redis, Docker, CI —</text>
-<text x="441" y="138" font-size="20" fill="#b8b8b8">production concerns included.</text>
-<text x="846" y="66" font-size="34" font-weight="700" fill="#ffffff">Learn</text>
-<text x="846" y="108" font-size="20" fill="#b8b8b8">GenAI, LangChain, LangGraph</text>
-<text x="846" y="138" font-size="20" fill="#b8b8b8">and agentic systems, by building.</text>
+<rect x="0" y="0" width="390" height="190" rx="20" fill="#0d0d14" stroke="#ff7a18" stroke-opacity=".5"/>
+<rect x="0" y="0" width="390" height="6" rx="3" fill="#ff7a18"/>
+<circle cx="58" cy="58" r="24" fill="#ff7a18" fill-opacity=".15"/>
+<text x="58" y="68" font-size="26" text-anchor="middle" fill="#ff7a18">⚒</text>
+<text x="98" y="70" font-size="34" font-weight="700" fill="#ffffff">Build</text><text x="36" y="118" font-size="20" fill="#b9b9c9">Complete products, shipped live —</text><text x="36" y="148" font-size="20" fill="#b9b9c9">frontend to deployment.</text>
+<rect x="405" y="0" width="390" height="190" rx="20" fill="#0d0d14" stroke="#ffc531" stroke-opacity=".5"/>
+<rect x="405" y="0" width="390" height="6" rx="3" fill="#ffc531"/>
+<circle cx="463" cy="58" r="24" fill="#ffc531" fill-opacity=".15"/>
+<text x="463" y="68" font-size="26" text-anchor="middle" fill="#ffc531">➤</text>
+<text x="503" y="70" font-size="34" font-weight="700" fill="#ffffff">Ship</text><text x="441" y="118" font-size="20" fill="#b9b9c9">Payments, Redis, Docker, CI —</text><text x="441" y="148" font-size="20" fill="#b9b9c9">production concerns included.</text>
+<rect x="810" y="0" width="390" height="190" rx="20" fill="#0d0d14" stroke="#7c5cff" stroke-opacity=".5"/>
+<rect x="810" y="0" width="390" height="6" rx="3" fill="#7c5cff"/>
+<circle cx="868" cy="58" r="24" fill="#7c5cff" fill-opacity=".15"/>
+<text x="868" y="68" font-size="26" text-anchor="middle" fill="#7c5cff">✦</text>
+<text x="908" y="70" font-size="34" font-weight="700" fill="#ffffff">Learn</text><text x="846" y="118" font-size="20" fill="#b9b9c9">GenAI, LangChain, LangGraph</text><text x="846" y="148" font-size="20" fill="#b9b9c9">and agentic systems, by building.</text>
 </svg>
