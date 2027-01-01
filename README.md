@@ -1,83 +1,69 @@
-<h1 align="center">Hi, I'm Mohit Shekhawat 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:333333&height=170&section=header&text=Mohit%20Shekhawat&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" alt="Mohit Shekhawat — Full-Stack Developer"/>
 
 <p align="center">
-	<a href="https://git.io/typing-svg">
-		<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Open+Source+Contributor;React+%2F+Next.js+Builder;Always+Learning+%26+Shipping" alt="Typing animation" />
-	</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=888888&center=true&vCenter=true&width=680&lines=React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+CRAG%2C+CitruSaaS+%26+BillSaathi;Now+exploring+GenAI+%26+agentic+systems" alt="Typing animation"/>
 </p>
 
 <p align="center">
-	📍 Jaipur, India
+  <a href="https://mohitshekhawat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mohit-shekhawat-a95650311"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/KO2hzkS1WO/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="mailto:mohitshekhawat1029@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+## About
+
+Full-stack developer and B.Tech CSE student at **IIIT Vadodara (2024–2028)**, based in Jaipur / Gandhinagar. I build complete products — frontend, backend, database, payments and deployment — and ship them live.
+
+- 🔭 **Currently building:** [CRAG](https://github.com/mohitshekhawat123/CRAG) (e-commerce), [CitruSaaS](https://github.com/mohitshekhawat123/CitruSaaS) (browser IDE, joint project) and [BillSaathi](https://github.com/mohitshekhawat123/BillSathi) (bills & notes app)
+- 🌱 **Currently learning:** GenAI, LangChain, LangGraph, RAG and agentic AI — building projects as I go
+- 🏆 **HackIIITV Runner-Up** (Cliffy) · **400+ LeetCode** problems solved
+- 💬 **Ask me about:** React/Next.js apps, Node.js APIs, PostgreSQL/Prisma, Redis, Docker and deploying on Render/Vercel
+
+## Featured projects
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **CRAG** | Full-stack e-commerce — customer + admin, Razorpay payments (test mode), refunds, coupons, verified reviews, Redis, Docker/Nginx, CI | React · Node · Express · PostgreSQL/Prisma | [Live](https://crag-navy.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CRAG) |
+| **CitruSaaS** | Browser-based IDE with integrated terminal and stack/module generator — joint project with [Ojas Dhargave](https://github.com/ojasdhargave-iiitv) | React · TypeScript · Express · PostgreSQL · WebSockets | [Live](https://citrusaas.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CitruSaaS) |
+| **Signalist** | Stock tracking with watchlists, price/volume alerts and market-news summaries | Next.js · TypeScript · MongoDB · Inngest | [Live](https://stock-app-one-eta.vercel.app/sign-in) · [Code](https://github.com/mohitshekhawat123/Stock_app) |
+| **BillSaathi** | Simple-English bills & notes reminder app built for my father (mock BBPS backend, not live payments) | Expo · React Native · TypeScript · Node | [Code](https://github.com/mohitshekhawat123/BillSathi) |
+| **Portfolio** | Black-and-white animated portfolio with case studies, timelapse and a ⌘K terminal | HTML · CSS · JavaScript · Vercel | [Live](https://mohitshekhawat.vercel.app/) · [Code](https://github.com/mohitshekhawat123/main-portfolio) |
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,postgres&theme=dark&perline=8" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, Express, PostgreSQL"/>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,redis,docker,nginx,git,github,vercel,python&theme=dark&perline=8" alt="MongoDB, Redis, Docker, Nginx, Git, GitHub, Vercel, Python"/>
 </p>
 
 <p align="center">
-I build practical, production-focused projects using React and Next.js, with strong interest in backend systems, clean architecture, and data structures.
+  <img src="https://img.shields.io/badge/Prisma-000000?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
+  <img src="https://img.shields.io/badge/Razorpay-000000?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/SQL-000000?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=white" alt="LangChain (learning)"/>
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph (learning)"/>
 </p>
 
-## About Me 🚀
-- 💻 Building full-stack web apps with modern JavaScript/TypeScript ecosystems.
-- 🧠 Interested in scalable backend design, databases, and developer experience.
-- 📚 Actively improving problem-solving through DSA and project-based learning.
-- 🤝 Open to collaboration on impactful open-source and product ideas.
+## GitHub activity
 
-## Tech Stack 🧰
-
-### Frontend 🎨
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
-
-### Backend and Databases ⚙️
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-001E2B?style=for-the-badge&logo=mongodb&logoColor=00ED64)
-![MySQL](https://img.shields.io/badge/MySQL-1F4E79?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools and Practices 🛠️
-![TypeScript](https://img.shields.io/badge/TypeScript-1E3A8A?style=for-the-badge&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1C1917?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0B2447?style=for-the-badge&logo=docker&logoColor=2496ED)
-
-## Featured Projects 🌟
-
-### Stock Market Tracking and Portfolio App 📈
-Modern real-time stock market tracking and watchlist platform built with Next.js. Includes market overview, interactive visuals, stock insights, and curated financial news.
-- Highlights: TradingView charts and heatmaps, Finnhub market data, Better Auth login, watchlist dashboard, Inngest and Nodemailer alerts, command search, dark and light mode
-- Tech: Next.js (App Router), React, TypeScript, MongoDB, Tailwind CSS, Radix UI, shadcn/ui
-- Repo: https://github.com/mohitshekhawat123/Stock_app
-- Live: https://stockapp-delta-lake.vercel.app/sign-in
-
-### Spotify Clone (Frontend) 🎵
-Responsive Spotify-inspired UI clone focused on modern layout systems, reusable components, and design consistency. Not affiliated with Spotify.
-- Highlights: Responsive sidebar and content layout, reusable component architecture, Vite development workflow, Vercel-ready setup
-- Tech: React, Vite, Tailwind CSS, JavaScript
-- Repo: https://github.com/mohitshekhawat123/Spotify_clone
-- Live: https://spotifyclone4.vercel.app/
-
-### Trot (Expo and React Native) 📱
-Mobile app built with Expo and React Native. Add one-line product description and key features when finalized.
-- Tech: Expo, React Native, TypeScript or JavaScript
-- Repo: https://github.com/mohitshekhawat123/Trot
-
-## Open Source and Contribution Activity 🔥
-
-### GitHub Stats 📊
-<p>
-	<img src="https://github-readme-stats.vercel.app/api?username=mohitshekhawat123&show_icons=true&theme=transparent" alt="Mohit's GitHub stats" />
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=mohitshekhawat123&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" alt="GitHub stats"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohitshekhawat123&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC" alt="Top languages"/>
+</p>
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=mohitshekhawat123&hide_border=true&background=0D1117&border=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="Contribution streak"/>
 </p>
 
-### Streak and Languages ⚡
-<p>
-	<img src="https://github-readme-streak-stats.herokuapp.com/?user=mohitshekhawat123&theme=transparent" alt="GitHub streak" />
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitshekhawat123&layout=compact&theme=transparent" alt="Top languages" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/github-snake.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/mohitshekhawat123/mohitshekhawat123/output/github-snake.svg"/>
+  </picture>
 </p>
 
-### Contribution Graph 🧩
-[![Mohit's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&theme=github-compact)](https://github.com/mohitshekhawat123)
-
-## Contact 📬
-- LinkedIn: https://www.linkedin.com/in/mohit-shekhawat-a95650311
-- Email: mohitshekhawat20s@gmail.com
-- Portfolio: <YOUR_PORTFOLIO>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:333333,100:000000&height=80&section=footer" alt=""/>
