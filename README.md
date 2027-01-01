@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mohitshekhawat123?tab=repositories&sort=stargazers"><img alt="Total stars" src="https://custom-icon-badges.demolab.com/github/stars/mohitshekhawat123?color=000000&style=for-the-badge&labelColor=333333&logo=star"/></a>
-  <a href="https://github.com/mohitshekhawat123?tab=followers"><img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/mohitshekhawat123?color=000000&labelColor=333333&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
+  <a href="https://github.com/mohitshekhawat123?tab=repositories&sort=stargazers"><img alt="Total stars" src="https://custom-icon-badges.demolab.com/github/stars/mohitshekhawat123?color=000000&style=for-the-badge&labelColor=000000&logo=star"/></a>
+  <a href="https://github.com/mohitshekhawat123?tab=followers"><img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/mohitshekhawat123?color=000000&labelColor=000000&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
 </p>
 
 <img src="./assets/tiles.svg" alt="Build, ship, learn" width="100%"/>
@@ -30,26 +30,8 @@ I build products, not just projects. B.Tech CSE student at **IIIT Vadodara (2024
 - 🌱 **Currently learning:** GenAI, LangChain, LangGraph, RAG and agentic AI — building projects as I go
 - 🏆 **HackIIITV Runner-Up** (Cliffy) · **400+ LeetCode** problems solved
 - 💬 **Ask me about:** React/Next.js apps, Node.js APIs, PostgreSQL/Prisma, Redis, Docker and deploying on Render/Vercel
+- 📌 **Top repos:** [CRAG](https://github.com/mohitshekhawat123/CRAG) · [CitruSaaS](https://github.com/mohitshekhawat123/CitruSaaS) · [Signalist](https://github.com/mohitshekhawat123/Stock_app) · [BillSaathi](https://github.com/mohitshekhawat123/BillSathi)
 - 📫 **Reach me:** [mohitshekhawat1029@gmail.com](mailto:mohitshekhawat1029@gmail.com) · [portfolio](https://mohitshekhawat.vercel.app/)
-
-## 📘 Top projects
-
-<div align="center">
-
-<a href="https://github.com/mohitshekhawat123/CRAG"><img src="./assets/project-crag.svg" alt="CRAG" width="49%"/></a>
-<a href="https://github.com/mohitshekhawat123/CitruSaaS"><img src="./assets/project-citrusaas.svg" alt="CitruSaaS" width="49%"/></a>
-<a href="https://github.com/mohitshekhawat123/Stock_app"><img src="./assets/project-signalist.svg" alt="Signalist" width="49%"/></a>
-<a href="https://github.com/mohitshekhawat123/BillSathi"><img src="./assets/project-billsaathi.svg" alt="BillSaathi" width="49%"/></a>
-
-</div>
-
-| Project | What it is | Links |
-|---|---|---|
-| **CRAG** | Full-stack e-commerce — customer + admin, Razorpay payments (test mode), refunds, coupons, verified reviews, Redis, Docker/Nginx, CI | [Live](https://crag-navy.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CRAG) |
-| **CitruSaaS** | Browser-based IDE with integrated terminal and stack/module generator — joint project with [Ojas Dhargave](https://github.com/ojasdhargave-iiitv) | [Live](https://citrusaas.vercel.app/) · [Code](https://github.com/mohitshekhawat123/CitruSaaS) |
-| **Signalist** | Stock tracking with watchlists, price/volume alerts and market-news summaries | [Live](https://stock-app-one-eta.vercel.app/sign-in) · [Code](https://github.com/mohitshekhawat123/Stock_app) |
-| **BillSaathi** | Simple-English bills & notes reminder app built for my father (mock BBPS backend, not live payments) | [Code](https://github.com/mohitshekhawat123/BillSathi) |
-| **Portfolio** | Black-and-white animated portfolio with case studies, timelapse and a ⌘K terminal | [Live](https://mohitshekhawat.vercel.app/) · [Code](https://github.com/mohitshekhawat123/main-portfolio) |
 
 ## 🛠️ My favorite tools
 
@@ -96,20 +78,20 @@ I build products, not just projects. B.Tech CSE student at **IIIT Vadodara (2024
 ## 📊 Stats and activity
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=mohitshekhawat123&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" alt="GitHub stats"/>
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohitshekhawat123&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" alt="Top languages"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=mohitshekhawat123&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF" alt="GitHub stats"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohitshekhawat123&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF" alt="Top languages"/>
 </p>
 
 ### 🔥 Streak stats
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=mohitshekhawat123&hide_border=true&background=000000&border=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="Contribution streak"/>
+  <img height="170" src="https://streak-stats.demolab.com/?user=mohitshekhawat123&hide_border=true&background=000000&border=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="Contribution streak"/>
 </p>
 
 ### ⚡ Contribution activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=000000&color=ffffff&line=ffffff&point=cccccc" alt="Contribution activity graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitshekhawat123&hide_border=true&area=true&bg_color=000000&color=ffffff&line=ffffff&point=ffffff" alt="Contribution activity graph"/>
 </p>
 
 <div align="center">
